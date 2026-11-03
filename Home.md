@@ -1,0 +1,1 @@
+apa yang di maksud dengan komputer komputer adalah benda atau alat untuk belajar dan bekerja dan bisa digunakan untuk berkomunikasi dengan teman dan keluarga jadi kamu harus bisa mempelajari dasar-dasar penggunaan komputer.dan kamu harus menguasai dan memahami cara penggunaan komputer
